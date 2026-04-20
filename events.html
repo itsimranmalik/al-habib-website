@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events &amp; Registration — Al-Habib Islamic Centre, Swindon</title>
+  <meta name="description" content="Upcoming events at Al-Habib Islamic Centre, Swindon — register online for community programmes, workshops, iftars and more.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pattern-band" aria-hidden="true"></div>
+  <div class="topbar">
+    <div class="container">
+      <span>📍 88 Chapel Street, Gorsehill, Swindon SN2 8DA</span>
+      <span class="next-prayer" id="topbar-next-prayer">Loading prayer times…</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Al-Habib Islamic Centre logo">
+        <span class="brand-text">
+          <span class="name">Al-Habib Islamic Centre</span>
+          <span class="sub">Swindon</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="prayer-times.html">Prayer Times</a>
+        <a href="events.html">Events</a>
+        <a href="education.html">Madrasah</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="btn-donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Events &amp; Registration</h1>
+      <p>Join us for community programmes throughout the year. Click <em>Register</em> on any event to reserve your place — registrations are collected securely and exported to Excel for the organising team.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Upcoming Events</h2>
+      <div class="grid grid-3" id="events-list" aria-live="polite">
+        <p class="muted">Loading events…</p>
+      </div>
+
+      <h2 style="margin-top:3rem;">Recent Past Events</h2>
+      <div class="grid grid-3" id="past-events">
+        <p class="muted">No past events to show yet.</p>
+      </div>
+
+      <div class="callout" style="margin-top:2rem;">
+        <strong>For organisers:</strong> Events on this page are loaded from <code>data/events.json</code>.
+        Each event’s <em>Register</em> button links to a Google Form whose responses land in a Google Sheet —
+        downloadable as Excel (.xlsx) at any time. See <a href="admin-guide.md">the admin guide</a> for the
+        step-by-step process to add a new event.
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid-4">
+        <div>
+          <h4>Al-Habib Islamic Centre</h4>
+          <p>88 Chapel Street,<br>Gorsehill, Swindon SN2 8DA</p>
+          <p>📞 01793 485896 · 📞 07824 997687</p>
+        </div>
+        <div><h4>Quick Links</h4><p><a href="about.html">About</a><br><a href="prayer-times.html">Prayer Times</a><br><a href="education.html">Madrasah</a></p></div>
+        <div><h4>Services</h4><p><a href="contact.html">Nikah</a><br><a href="contact.html">Janazah</a><br><a href="contact.html">New Muslim Support</a></p></div>
+        <div><h4>Stay Connected</h4><p><a href="#">Facebook</a> · <a href="#">WhatsApp</a> · <a href="#">YouTube</a></p></div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year"></span> Al-Habib Islamic Centre, Swindon.</span>
+        <span>Built with care for our community.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

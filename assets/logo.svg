@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Al-Habib Islamic Centre logo">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E6B4E"/>
+      <stop offset="100%" stop-color="#0A4F3A"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer 8-point star (Islamic geometric motif) -->
+  <g transform="translate(60 60)">
+    <g fill="url(#g1)">
+      <polygon points="0,-52 12,-18 48,-18 20,4 32,36 0,18 -32,36 -20,4 -48,-18 -12,-18"/>
+      <polygon transform="rotate(22.5)" points="0,-52 12,-18 48,-18 20,4 32,36 0,18 -32,36 -20,4 -48,-18 -12,-18" opacity="0.75"/>
+    </g>
+    <!-- Inner circle -->
+    <circle r="28" fill="#FAF6EC" stroke="#C7A24A" stroke-width="2"/>
+    <!-- Crescent -->
+    <g>
+      <circle cx="-4" cy="0" r="16" fill="#0E6B4E"/>
+      <circle cx="2"  cy="-2" r="14" fill="#FAF6EC"/>
+    </g>
+    <!-- Star inside crescent -->
+    <polygon points="12,-2 14,4 20,4 15,8 17,14 12,10 7,14 9,8 4,4 10,4" fill="#C7A24A"/>
+  </g>
+</svg>

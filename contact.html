@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Services — Al-Habib Islamic Centre, Swindon</title>
+  <meta name="description" content="Contact Al-Habib Islamic Centre, Swindon — Nikah, Janazah, school visits, new Muslim support and general enquiries.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pattern-band" aria-hidden="true"></div>
+  <div class="topbar">
+    <div class="container">
+      <span>📍 88 Chapel Street, Gorsehill, Swindon SN2 8DA</span>
+      <span class="next-prayer" id="topbar-next-prayer">Loading prayer times…</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Al-Habib Islamic Centre logo">
+        <span class="brand-text">
+          <span class="name">Al-Habib Islamic Centre</span>
+          <span class="sub">Swindon</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="prayer-times.html">Prayer Times</a>
+        <a href="events.html">Events</a>
+        <a href="education.html">Madrasah</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="btn-donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact &amp; Services</h1>
+      <p>How to reach the centre — and how we can help.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-2">
+      <div>
+        <h2>Visit Us</h2>
+        <p>
+          <strong>Al-Habib Islamic Centre</strong><br>
+          88 Chapel Street<br>
+          Gorsehill, Swindon<br>
+          Wiltshire SN2 8DA
+        </p>
+        <p>
+          📞 <strong>Office:</strong> <a href="tel:01793485896">01793 485896</a><br>
+          📞 <strong>Mobile:</strong> <a href="tel:07824997687">07824 997687</a><br>
+          ✉️ <strong>Email:</strong> <a href="mailto:info@alhabibcentre.org.uk">info@alhabibcentre.org.uk</a>
+        </p>
+        <p class="muted"><em>(Email is a placeholder — replace with your real address.)</em></p>
+
+        <h2 style="margin-top:1.5rem;">Find Us</h2>
+        <div style="border:1px solid var(--color-border);border-radius:var(--radius);overflow:hidden;">
+          <!-- Replace src with your real Google Maps embed code -->
+          <iframe
+            title="Map of Al-Habib Islamic Centre"
+            src="https://www.google.com/maps?q=88+Chapel+Street+Gorsehill+Swindon+SN2+8DA&output=embed"
+            width="100%" height="300" style="border:0;display:block;"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+      <div>
+        <h2>Send Us a Message</h2>
+        <p>For general enquiries, please use the form below.</p>
+        <!--
+          To make this form actually send: sign up at https://formspree.io (free for low volume),
+          create a form, and replace YOUR_FORM_ID below with the Formspree endpoint, e.g.
+          action="https://formspree.io/f/abcdwxyz"
+        -->
+        <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" required autocomplete="name">
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+          </div>
+          <div>
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option>General enquiry</option>
+              <option>Nikah (Islamic marriage)</option>
+              <option>Janazah (funeral)</option>
+              <option>Madrasah / classes</option>
+              <option>New Muslim support</option>
+              <option>School / interfaith visit</option>
+              <option>Volunteering</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="muted" style="font-size:.85rem;">By sending, you agree to be contacted by the centre regarding your enquiry.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2 class="center">Our Services</h2>
+      <div class="grid grid-3" style="margin-top:1.5rem;">
+        <div class="card"><div class="icon">💍</div><h3>Nikah (Islamic Marriage)</h3><p>Please contact the office in advance to arrange a date and discuss requirements.</p></div>
+        <div class="card"><div class="icon">🕊️</div><h3>Janazah (Funeral)</h3><p>Compassionate support for bereaved families, including Janazah salah and guidance on burial arrangements.</p></div>
+        <div class="card"><div class="icon">🤲</div><h3>New Muslim Support</h3><p>Mentorship and a warm community for those who have recently embraced Islam.</p></div>
+        <div class="card"><div class="icon">🎒</div><h3>School &amp; Interfaith Visits</h3><p>We welcome school groups and visitors from other faith communities. Please book ahead.</p></div>
+        <div class="card"><div class="icon">👨‍👩‍👧</div><h3>Family &amp; Counselling Support</h3><p>Confidential pastoral support from the Imam — available on request.</p></div>
+        <div class="card"><div class="icon">🙋</div><h3>Volunteering</h3><p>From madrasah to events, your time is a Sadaqah. Speak to the committee to get involved.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid-4">
+        <div>
+          <h4>Al-Habib Islamic Centre</h4>
+          <p>88 Chapel Street,<br>Gorsehill, Swindon SN2 8DA</p>
+          <p>📞 01793 485896 · 📞 07824 997687</p>
+        </div>
+        <div><h4>Quick Links</h4><p><a href="about.html">About</a><br><a href="prayer-times.html">Prayer Times</a><br><a href="events.html">Events</a></p></div>
+        <div><h4>Services</h4><p><a href="contact.html">Nikah</a><br><a href="contact.html">Janazah</a><br><a href="contact.html">New Muslim Support</a></p></div>
+        <div><h4>Stay Connected</h4><p><a href="#">Facebook</a> · <a href="#">WhatsApp</a> · <a href="#">YouTube</a></p></div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year"></span> Al-Habib Islamic Centre, Swindon.</span>
+        <span>Built with care for our community.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

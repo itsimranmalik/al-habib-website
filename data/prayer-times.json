@@ -1,0 +1,24 @@
+{
+  "updated": "2026-04-20",
+  "notes": "Edit this file to update prayer times. 'default' is used when no per-day entry exists. Times are 24-hour HH:MM. Update Iqamah independently from Athan.",
+  "default": {
+    "Fajr":     { "athan": "04:45", "iqamah": "05:15" },
+    "Sunrise":  { "athan": "06:10", "iqamah": "06:10" },
+    "Dhuhr":    { "athan": "13:10", "iqamah": "13:30" },
+    "Asr":      { "athan": "17:30", "iqamah": "18:00" },
+    "Maghrib":  { "athan": "20:05", "iqamah": "20:10" },
+    "Isha":     { "athan": "21:45", "iqamah": "22:00" },
+    "Jumu'ah":  { "athan": "13:10", "iqamah": "13:30" }
+  },
+  "days": {
+    "2026-04-20": {
+      "Fajr":     { "athan": "04:45", "iqamah": "05:15" },
+      "Sunrise":  { "athan": "06:10", "iqamah": "06:10" },
+      "Dhuhr":    { "athan": "13:10", "iqamah": "13:30" },
+      "Asr":      { "athan": "17:30", "iqamah": "18:00" },
+      "Maghrib":  { "athan": "20:05", "iqamah": "20:10" },
+      "Isha":     { "athan": "21:45", "iqamah": "22:00" },
+      "Jumu'ah":  { "athan": "13:10", "iqamah": "13:30" }
+    }
+  }
+}

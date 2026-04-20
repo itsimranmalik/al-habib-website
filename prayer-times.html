@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prayer Times — Al-Habib Islamic Centre, Swindon</title>
+  <meta name="description" content="Daily prayer times and iqamah schedule at Al-Habib Islamic Centre, Swindon.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pattern-band" aria-hidden="true"></div>
+  <div class="topbar">
+    <div class="container">
+      <span>📍 88 Chapel Street, Gorsehill, Swindon SN2 8DA</span>
+      <span class="next-prayer" id="topbar-next-prayer">Loading prayer times…</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Al-Habib Islamic Centre logo">
+        <span class="brand-text">
+          <span class="name">Al-Habib Islamic Centre</span>
+          <span class="sub">Swindon</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="prayer-times.html">Prayer Times</a>
+        <a href="events.html">Events</a>
+        <a href="education.html">Madrasah</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="btn-donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Prayer Times</h1>
+      <p>Daily Salah and Iqamah times for Al-Habib Islamic Centre. Times may vary slightly — please arrive a few minutes early.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Today</h2>
+      <div class="prayer-summary" id="prayer-summary" aria-live="polite">
+        <p class="muted">Loading prayer times…</p>
+      </div>
+
+      <h2 style="margin-top:2rem;">Detailed Schedule</h2>
+      <table class="prayer-table">
+        <thead>
+          <tr>
+            <th>Prayer</th>
+            <th>Athan (Begins)</th>
+            <th>Iqamah (Congregation)</th>
+          </tr>
+        </thead>
+        <tbody id="prayer-table-body">
+          <tr><td colspan="3" class="muted">Loading…</td></tr>
+        </tbody>
+      </table>
+      <p class="muted" id="prayer-updated" style="margin-top:.75rem;"></p>
+
+      <div class="callout" style="margin-top:2rem;">
+        <strong>Jumu‘ah:</strong> Every Friday, Khutbah begins at the Dhuhr athan time and Iqamah follows shortly after.
+        Brothers are encouraged to arrive early. Sisters have a dedicated prayer space.
+      </div>
+
+      <h2 style="margin-top:2rem;">Notes</h2>
+      <ul>
+        <li>Times are based on calculations suitable for Swindon (latitude 51.56°N).</li>
+        <li>Iqamah times are set by the committee and reviewed regularly.</li>
+        <li>During Ramadan, a separate Taraweeh and Suhoor schedule will be published.</li>
+        <li>Children are welcome; please supervise younger ones during prayers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid-4">
+        <div>
+          <h4>Al-Habib Islamic Centre</h4>
+          <p>88 Chapel Street,<br>Gorsehill, Swindon SN2 8DA</p>
+          <p>📞 01793 485896 · 📞 07824 997687</p>
+        </div>
+        <div><h4>Quick Links</h4><p><a href="about.html">About</a><br><a href="events.html">Events</a><br><a href="education.html">Madrasah</a></p></div>
+        <div><h4>Services</h4><p><a href="contact.html">Nikah</a><br><a href="contact.html">Janazah</a><br><a href="contact.html">New Muslim Support</a></p></div>
+        <div><h4>Stay Connected</h4><p><a href="#">Facebook</a> · <a href="#">WhatsApp</a> · <a href="#">YouTube</a></p></div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year"></span> Al-Habib Islamic Centre, Swindon.</span>
+        <span>Built with care for our community.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

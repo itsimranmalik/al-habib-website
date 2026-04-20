@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Al-Habib Islamic Centre — Swindon</title>
+  <meta name="description" content="Al-Habib Islamic Centre in Swindon (Gorsehill) — prayer times, Madrasah, community events, and services for the Muslim community of Swindon and Wiltshire.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pattern-band" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container">
+      <span>📍 88 Chapel Street, Gorsehill, Swindon SN2 8DA</span>
+      <span class="next-prayer" id="topbar-next-prayer">Loading prayer times…</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Al-Habib Islamic Centre logo">
+        <span class="brand-text">
+          <span class="name">Al-Habib Islamic Centre</span>
+          <span class="sub">Swindon · Est. serving the community</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="prayer-times.html">Prayer Times</a>
+        <a href="events.html">Events</a>
+        <a href="education.html">Madrasah</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="btn-donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+      <h1>Welcome to Al-Habib Islamic Centre</h1>
+      <p class="lead">A place of worship, learning and community in the heart of Gorsehill, Swindon. Serving families across Wiltshire with daily prayers, Qur’an education and services rooted in mercy and hospitality.</p>
+      <div class="cta">
+        <a class="btn btn-accent" href="prayer-times.html">View Prayer Times</a>
+        <a class="btn btn-outline" href="events.html" style="color:#fff;border-color:#fff;">Upcoming Events</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prayer times summary -->
+  <section class="section">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;">
+        <h2>Today’s Prayer Times</h2>
+        <a href="prayer-times.html">Full monthly timetable →</a>
+      </div>
+      <div class="prayer-summary" id="prayer-summary" aria-live="polite">
+        <p class="muted">Loading prayer times…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--alt">
+    <div class="container">
+      <h2 class="center">Our Services</h2>
+      <p class="center muted" style="max-width:60ch;margin:0 auto 2rem;">
+        From five daily prayers to Islamic education for children and life-cycle services for families — the centre is here for you.
+      </p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon">🕌</div>
+          <h3>Five Daily Prayers &amp; Jumu‘ah</h3>
+          <p>Congregational prayers held daily with Jumu‘ah every Friday. Separate facilities for sisters.</p>
+          <a href="prayer-times.html">See times →</a>
+        </div>
+        <div class="card">
+          <div class="icon">📖</div>
+          <h3>Madrasah &amp; Qur’an Classes</h3>
+          <p>Structured Qur’an, Tajweed and Islamic studies for children. Adult classes also available.</p>
+          <a href="education.html">Learn more →</a>
+        </div>
+        <div class="card">
+          <div class="icon">💍</div>
+          <h3>Nikah &amp; Family Support</h3>
+          <p>Islamic marriage (Nikah) services and family guidance from the Imam and committee.</p>
+          <a href="contact.html">Get in touch →</a>
+        </div>
+        <div class="card">
+          <div class="icon">🕊️</div>
+          <h3>Janazah &amp; Bereavement</h3>
+          <p>Funeral prayers and compassionate support for bereaved families, available on request.</p>
+          <a href="contact.html">Request support →</a>
+        </div>
+        <div class="card">
+          <div class="icon">🎓</div>
+          <h3>Community Events</h3>
+          <p>Iftars, open days, workshops, and lectures. Register online so we can welcome you well.</p>
+          <a href="events.html">See events →</a>
+        </div>
+        <div class="card">
+          <div class="icon">🤲</div>
+          <h3>New Muslim Support</h3>
+          <p>Welcoming new Muslims with mentorship, basics of Islam and a supportive community.</p>
+          <a href="contact.html">Reach out →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming events -->
+  <section class="section">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;">
+        <h2>Upcoming Events</h2>
+        <a href="events.html">All events →</a>
+      </div>
+      <div class="grid grid-3" id="upcoming-events" aria-live="polite">
+        <p class="muted">Loading events…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate callout -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="card" style="text-align:center;padding:2.5rem;">
+        <h2>Support Your Masjid</h2>
+        <p class="muted" style="max-width:60ch;margin:0 auto 1.25rem;">
+          Al-Habib Islamic Centre is sustained by the generosity of our community. Your Sadaqah, Zakat and regular giving keep the doors open, the lights on and the programmes running.
+        </p>
+        <a class="btn btn-accent" href="donate.html">Donate Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid grid-4">
+        <div>
+          <h4>Al-Habib Islamic Centre</h4>
+          <p>88 Chapel Street,<br>Gorsehill, Swindon<br>Wiltshire SN2 8DA</p>
+          <p>📞 01793 485896<br>📞 07824 997687</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <p>
+            <a href="about.html">About Us</a><br>
+            <a href="prayer-times.html">Prayer Times</a><br>
+            <a href="events.html">Events</a><br>
+            <a href="education.html">Madrasah</a>
+          </p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <p>
+            <a href="contact.html">Nikah</a><br>
+            <a href="contact.html">Janazah</a><br>
+            <a href="contact.html">New Muslim Support</a><br>
+            <a href="contact.html">School Visits</a>
+          </p>
+        </div>
+        <div>
+          <h4>Stay Connected</h4>
+          <p>Follow updates and announcements from the centre.</p>
+          <p>
+            <a href="#">Facebook</a> · <a href="#">WhatsApp</a> · <a href="#">YouTube</a>
+          </p>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year"></span> Al-Habib Islamic Centre, Swindon. All rights reserved.</span>
+        <span>Built with care for our community.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <!-- Netlify Identity: handles post-invite confirmation redirect to /admin/ -->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
+        }
+      });
+    }
+  </script>
+</body>
+</html>

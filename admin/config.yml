@@ -1,0 +1,122 @@
+# Decap CMS configuration for Al-Habib Islamic Centre
+# -----------------------------------------------------
+# Docs: https://decapcms.org/docs/
+#
+# Auth: Netlify Identity + Git Gateway (single-admin, invite-only).
+#       See README setup steps. No code changes needed here when you go live.
+
+backend:
+  name: git-gateway
+  branch: main         # change to "master" if your default branch is master
+
+# Where uploaded images live (e.g. event posters you add via the CMS)
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+# Nicer commit messages in the GitHub history
+site_url: https://alhabibcentre.org.uk
+display_url: https://alhabibcentre.org.uk
+logo_url: /assets/logo.svg
+
+collections:
+  # ---------------------------------------------------
+  # 1) EVENTS  (data/events.json)
+  # ---------------------------------------------------
+  - name: "events"
+    label: "Events"
+    description: "Add, edit and remove events shown on the website. Paste the Google Form link into 'Registration URL' when you need registrations."
+    editor:
+      preview: false
+    files:
+      - file: "data/events.json"
+        name: "events_file"
+        label: "Events list"
+        fields:
+          - { name: "updated", label: "Last updated (YYYY-MM-DD)", widget: "string" }
+          - { name: "notes",   label: "Internal notes", widget: "text", required: false }
+          - name: "events"
+            label: "Events"
+            label_singular: "Event"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.date}}"
+            fields:
+              - { name: "id",           label: "ID (unique slug, e.g. iftar-2026-05-15)", widget: "string" }
+              - { name: "title",        label: "Title", widget: "string" }
+              - { name: "date",         label: "Date",  widget: "date",   format: "YYYY-MM-DD" }
+              - { name: "start_time",   label: "Start time (24-hr HH:MM)", widget: "string" }
+              - { name: "end_time",     label: "End time (24-hr HH:MM)",   widget: "string", required: false }
+              - { name: "location",     label: "Location", widget: "string" }
+              - { name: "description",  label: "Description", widget: "text" }
+              - { name: "free",         label: "Free event", widget: "boolean", default: true }
+              - { name: "registration_required", label: "Registration required?", widget: "boolean", default: false }
+              - { name: "registration_url",      label: "Registration URL (paste your Google Form link)", widget: "string", required: false }
+              - { name: "info_url",     label: "More-info URL (optional)", widget: "string", required: false }
+              - { name: "full",         label: "Mark as FULL (hides Register button)", widget: "boolean", default: false, required: false }
+
+  # ---------------------------------------------------
+  # 2) PRAYER TIMES  (data/prayer-times.json — default times)
+  # ---------------------------------------------------
+  - name: "prayer"
+    label: "Prayer Times"
+    description: "Default daily prayer and iqamah times. For Ramadan or specific-day overrides, edit data/prayer-times.json directly in GitHub."
+    editor:
+      preview: false
+    files:
+      - file: "data/prayer-times.json"
+        name: "prayer_file"
+        label: "Prayer Times"
+        fields:
+          - { name: "updated", label: "Last updated (YYYY-MM-DD)", widget: "string" }
+          - { name: "notes",   label: "Notes", widget: "text", required: false }
+          - name: "default"
+            label: "Default daily times"
+            widget: "object"
+            fields:
+              - name: "Fajr"
+                label: "Fajr"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Athan (HH:MM)",  widget: "string" }
+                  - { name: "iqamah", label: "Iqamah (HH:MM)", widget: "string" }
+              - name: "Sunrise"
+                label: "Sunrise"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Sunrise (HH:MM)", widget: "string" }
+                  - { name: "iqamah", label: "—",               widget: "string" }
+              - name: "Dhuhr"
+                label: "Dhuhr"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Athan (HH:MM)",  widget: "string" }
+                  - { name: "iqamah", label: "Iqamah (HH:MM)", widget: "string" }
+              - name: "Asr"
+                label: "Asr"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Athan (HH:MM)",  widget: "string" }
+                  - { name: "iqamah", label: "Iqamah (HH:MM)", widget: "string" }
+              - name: "Maghrib"
+                label: "Maghrib"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Athan (HH:MM)",  widget: "string" }
+                  - { name: "iqamah", label: "Iqamah (HH:MM)", widget: "string" }
+              - name: "Isha"
+                label: "Isha"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Athan (HH:MM)",  widget: "string" }
+                  - { name: "iqamah", label: "Iqamah (HH:MM)", widget: "string" }
+              - name: "Jumu'ah"
+                label: "Jumu'ah"
+                widget: "object"
+                fields:
+                  - { name: "athan",  label: "Khutbah begins (HH:MM)", widget: "string" }
+                  - { name: "iqamah", label: "Iqamah (HH:MM)",         widget: "string" }
+          - name: "days"
+            label: "Per-day overrides (advanced — usually leave empty)"
+            widget: "object"
+            required: false
+            fields:
+              - { name: "placeholder", label: "Leave blank unless editing JSON directly", widget: "string", required: false }
